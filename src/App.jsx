@@ -1,0 +1,33 @@
+  import { useState } from 'react';
+  import './App.css';
+import EmployeeParent from './Employee';
+
+
+  function App() {
+    return (
+      <div>
+        <h1>Hello Madhav!</h1>
+        <Counter />
+        <EmployeeParent />
+      </div>
+    );
+  }
+
+  function Counter() {
+    const [count, setCount] = useState(0);
+
+    return (
+      <div>
+        <h2>Counter: {count}</h2>
+
+        <button onClick={() => setCount(count + 1)}>
+          Increase
+        </button>
+
+        <button onClick={() => setCount(count - 1)}>
+          Decrease
+        </button>
+      </div>
+    );
+  }
+  export default App;
