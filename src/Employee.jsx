@@ -5,8 +5,8 @@ function EmployeeParent() {
     const employees = [
         { name: "Avinash", age: 26, role: "Sap Consultant" },
         { name: "Vinayak", age: 25, role: "Java Developer" },
-        { name: "Mahi", age: 58, role: "Cricket player" }
-    ]
+        { name: "Mahi", age: 58, role: "Cricket player" }]
+        
   return (
     <div className="container">
       <h1>Employee List</h1>

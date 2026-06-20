@@ -1,33 +1,55 @@
-  import { useState } from 'react';
-  import './App.css';
+import { useState } from 'react';
+import './App.css';
 import EmployeeParent from './Employee';
+import UseEffect from './UseEffect';
+import HelloWorld from './HelloWorld';
 
 
   function App() {
     return (
       <div>
-        <h1>Hello Madhav!</h1>
+        {/* <h1>Hello Madhav!</h1>
         <Counter />
         <EmployeeParent />
+        <UseEffect />
+        <HelloWorld /> */}
+
+        <nav className="navbar navbar-expand-lg bg-body-tertiary">
+  <div className="container-fluid">
+    <a className="navbar-brand" href="/ ">TextUtils</a>
+    <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span className="navbar-toggler-icon"></span>
+    </button>
+    <div className="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul className="navbar-nav me-auto mb-2 mb-lg-0">
+        <li className="nav-item">
+          <a className="nav-link active" aria-current="page" href="/ ">Home</a>
+        </li>
+        <li className="nav-item">
+          <a className="nav-link" href="/ ">About</a>
+        </li>
+      </ul>
+      <form className="d-flex" role="search">
+        <input className="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button className="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
       </div>
     );
   }
-
+  
   function Counter() {
     const [count, setCount] = useState(0);
 
     return (
       <div>
-        <h2>Counter: {count}</h2>
-
-        <button onClick={() => setCount(count + 1)}>
-          Increase
-        </button>
-
-        <button onClick={() => setCount(count - 1)}>
-          Decrease
-        </button>
+        <h1>Counter : {count}</h1>
+        <button onClick = {() => setCount(count + 1 )}> Increase </button>
+        <button onClick = {() => setCount(count - 1 )}> Decrease </button>
       </div>
-    );
+
+    )
   }
   export default App;
